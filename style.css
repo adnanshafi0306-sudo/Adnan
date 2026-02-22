@@ -1,0 +1,279 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background: linear-gradient(45deg, #007bff, #00c6ff);
+    color: white;
+    padding: 40px 0;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.profile-img {
+    width: 200px;
+    border-radius: 50%;
+    border: 4px solid white;
+}
+
+.intro h1 {
+    font-size: 36px;
+}
+
+/* Project Animation */
+.project-section {
+    text-align: center;
+    padding: 30px;
+    background-color: #fff3cd;
+}
+
+.animated-project {
+    font-size: 22px;
+    font-weight: bold;
+    animation: slide 4s infinite alternate;
+}
+
+@keyframes slide {
+    from { letter-spacing: 2px; color: #ff5733; }
+    to { letter-spacing: 6px; color: #6f42c1; }
+}
+
+/* Skills Rectangle Animated */
+.skills-section {
+    text-align: center;
+    padding: 40px;
+}
+
+.skill {
+    display: inline-block;
+    padding: 12px 20px;
+    margin: 8px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    animation: colorChange 5s infinite;
+}
+
+@keyframes colorChange {
+    0% { background: #ff6f61; }
+    25% { background: #6f42c1; }
+    50% { background: #20c997; }
+    75% { background: #fd7e14; }
+    100% { background: #ff6f61; }
+}
+
+/* CV Circles */
+.cv-section {
+    text-align: center;
+    padding: 40px;
+    background: #f8f9fa;
+}
+
+.cv-circles {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.circle {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #ff4e50, #1e90ff);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: bold;
+    animation: rotate 6s linear infinite;
+}
+
+@keyframes rotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Contact */
+.contact-section {
+    text-align: center;
+    padding: 40px;
+    background-color: #e6f2ff;
+}
+
+.phone {
+    color: #e67e22;
+    font-weight: bold;
+}
+
+.email {
+    color: #2980b9;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 80%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #007bff;
+}
+
+input[type=submit] {
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+input[type=submit]:hover {
+    background: #0056b3;
+}body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background: linear-gradient(45deg, #007bff, #00c6ff);
+    color: white;
+    padding: 40px 0;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.profile-img {
+    width: 200px;
+    border-radius: 50%;
+    border: 4px solid white;
+}
+
+.intro h1 {
+    font-size: 36px;
+}
+
+/* Project Animation */
+.project-section {
+    text-align: center;
+    padding: 30px;
+    background-color: #fff3cd;
+}
+
+.animated-project {
+    font-size: 22px;
+    font-weight: bold;
+    animation: slide 4s infinite alternate;
+}
+
+@keyframes slide {
+    from { letter-spacing: 2px; color: #ff5733; }
+    to { letter-spacing: 6px; color: #6f42c1; }
+}
+
+/* Skills Rectangle Animated */
+.skills-section {
+    text-align: center;
+    padding: 40px;
+}
+
+.skill {
+    display: inline-block;
+    padding: 12px 20px;
+    margin: 8px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    animation: colorChange 5s infinite;
+}
+
+@keyframes colorChange {
+    0% { background: #ff6f61; }
+    25% { background: #6f42c1; }
+    50% { background: #20c997; }
+    75% { background: #fd7e14; }
+    100% { background: #ff6f61; }
+}
+
+/* CV Circles */
+.cv-section {
+    text-align: center;
+    padding: 40px;
+    background: #f8f9fa;
+}
+
+.cv-circles {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.circle {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #ff4e50, #1e90ff);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: bold;
+    animation: rotate 6s linear infinite;
+}
+
+@keyframes rotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Contact */
+.contact-section {
+    text-align: center;
+    padding: 40px;
+    background-color: #e6f2ff;
+}
+
+.phone {
+    color: #e67e22;
+    font-weight: bold;
+}
+
+.email {
+    color: #2980b9;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 80%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #007bff;
+}
+
+input[type=submit] {
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+input[type=submit]:hover {
+    background: #0056b3;
+}
